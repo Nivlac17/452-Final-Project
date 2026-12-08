@@ -178,6 +178,16 @@ Use this log to record each project work session. Add a new entry whenever you w
 - **Blockers:** None.
 - **Next steps:** None recorded.
 
+### Session 18 — 2026-12-06 — MemorialMapper partnership and product planning
+
+- **Time spent:** 1 hour (user-reported)
+- **Goals:** Pitch and plan potential product adaptation and partnership opportunities with the MemorialMapper owner.
+- **Work completed:** Discussed a potential future deal, adapting PersonaBuilder to better meet MemorialMapper’s business needs, using MemorialMapper data to create more personas, and possible funding for product deployment.
+- **Files / features changed:** None.
+- **Decisions / notes:** No deal, data access, or funding commitment recorded.
+- **Blockers:** None.
+- **Next steps:** Clarify business requirements, potential data access, and a funding path.
+
 ## Session Entry Template
 
 Copy this section for each new work session and fill it in with the work completed.
@@ -198,7 +208,7 @@ Copy this section for each new work session and fill it in with the work complet
 
 | Measure | Total |
 |---|---:|
-| Recorded project work | 14 hours 4 minutes (14.07 hours) |
+| Recorded project work | 15 hours 4 minutes (15.07 hours) |
 | Target | 30–40 hours |
 
 Update the recorded total after each work session. Exclude administrative setup such as creating this log unless it is part of substantive project work.
