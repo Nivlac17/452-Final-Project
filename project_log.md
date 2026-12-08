@@ -188,6 +188,16 @@ Use this log to record each project work session. Add a new entry whenever you w
 - **Blockers:** None.
 - **Next steps:** Clarify business requirements, potential data access, and a funding path.
 
+### Session 19 — 2026-11-23 (late entry) — Refine ERD visual and explain architecture
+
+- **Time spent:** Not recorded (excluded from total; the chat did not establish a reliable duration)
+- **Goals:** Make the ERD easier to read and prepare a concise explanation of the project's main technology.
+- **Work completed:** Improved text contrast on the ERD's light background while preserving its structure. Wrote a five-sentence explanation of the retrieval-augmented generation flow, including text passages, embeddings, source matching, citations, and Supabase's role.
+- **Files / features changed:** `mermaid-diagram-readable.png`; architecture explanation provided in chat.
+- **Decisions / notes:** No project behavior or ERD structure changed. The work is documented here, but no time was added to the recorded total.
+- **Blockers:** None.
+- **Next steps:** None recorded.
+
 ## Session Entry Template
 
 Copy this section for each new work session and fill it in with the work completed.
