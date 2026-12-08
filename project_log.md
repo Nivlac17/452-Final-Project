@@ -198,6 +198,16 @@ Use this log to record each project work session. Add a new entry whenever you w
 - **Blockers:** None.
 - **Next steps:** None recorded.
 
+### Session 20 — 2026-12-08 — Discuss whole-document retrieval
+
+- **Time spent:** 31 minutes (elapsed discussion time, measured from the first message in this discussion using chat timestamps)
+- **Goals:** Understand how the two-repository setup works and how PersonaBuilder could return complete documents or larger source passages on request.
+- **Work completed:** Reviewed the roles of the live `calvinmerrell.com` frontend, the PersonaBuilder project repository, and Supabase. Explained passage chunking and semantic retrieval, then discussed a direct full-source mode that returns saved text or ordered passages when explicitly requested. The user reported that typed story input worked well.
+- **Files / features changed:** `project_log.md` only.
+- **Decisions / notes:** Full-document retrieval is a proposed feature and has not been implemented. The 31-minute duration is elapsed discussion time; the user's earlier hands-on story test is not included because its duration was not provided.
+- **Blockers:** None.
+- **Next steps:** Revisit full-document and larger-passage retrieval later.
+
 ## Session Entry Template
 
 Copy this section for each new work session and fill it in with the work completed.
@@ -218,7 +228,7 @@ Copy this section for each new work session and fill it in with the work complet
 
 | Measure | Total |
 |---|---:|
-| Recorded project work | 15 hours 4 minutes (15.07 hours) |
+| Recorded project work | 15 hours 35 minutes (15.58 hours) |
 | Target | 30–40 hours |
 
 Update the recorded total after each work session. Exclude administrative setup such as creating this log unless it is part of substantive project work.
