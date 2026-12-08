@@ -128,6 +128,56 @@ Use this log to record each project work session. Add a new entry whenever you w
 - **Blockers:** A signed-in persona submission was not available to test from this session.
 - **Next steps:** Retry submitting a persona in the production app and report any remaining error.
 
+### Session 13 — 2026-11-30 — Final project presentation preparation
+
+- **Time spent:** About 1 hour (estimated)
+- **Goals:** Prepare for the final project presentation.
+- **Work completed:** Prepared the final project presentation.
+- **Files / features changed:** Presentation materials.
+- **Decisions / notes:** Time is approximate, as requested.
+- **Blockers:** None.
+- **Next steps:** Present the final project.
+
+### Session 14 — 2026-11-30 — Advertising and idea development
+
+- **Time spent:** About 2 hours (estimated)
+- **Goals:** Develop advertising ideas for the final project.
+- **Work completed:** Worked on advertising and idea development for the project.
+- **Files / features changed:** Advertising and idea development materials.
+- **Decisions / notes:** Time is approximate, as requested.
+- **Blockers:** None.
+- **Next steps:** Refine the advertising ideas for presentation or use.
+
+### Session 15 — 2026-11-30 — Troubleshooting and user testing
+
+- **Time spent:** 4 hours
+- **Goals:** Troubleshoot the project and test it with users.
+- **Work completed:** Troubleshot the project and conducted user testing.
+- **Files / features changed:** Project fixes and user-testing materials.
+- **Decisions / notes:** None.
+- **Blockers:** None.
+- **Next steps:** Apply any remaining fixes identified during testing.
+
+### Session 16 — 2026-12-07 — Add persona sources and deploy website update
+
+- **Time spent:** About 30 minutes (estimated)
+- **Goals:** Let users add persona information by pasting stories and uploading common document formats, then publish the change to the live website.
+- **Work completed:** Added titled story pasting and support for `.txt`, `.md`, and Word `.docx` uploads in the live Vite frontend. Word files are text-extracted, and pasted, TXT, and Markdown content is sent through the existing private storage and indexing flow. Updated the project documentation and English PersonaBuilder article. Built the site, pushed the update to `main`, confirmed the GitHub Pages workflow succeeded, and verified the new options are present in the live app bundle.
+- **Files / features changed:** `vite-calvinmerrell.com/src/PersonaBuilderApp.tsx`, `vite-calvinmerrell.com/src/PersonaBuilder.css`, package files, website README and PersonaBuilder article; `project_log.md`.
+- **Decisions / notes:** Google Docs can be pasted or downloaded as `.docx`; direct Google Drive import is not included.
+- **Blockers:** None.
+- **Next steps:** None recorded.
+
+### Session 17 — 2026-12-07 — Project discussion with Hyrum
+
+- **Time spent:** 30 minutes (user-reported)
+- **Goals:** Discuss the project with Hyrum.
+- **Work completed:** Project discussion with Hyrum at 12:00 PM.
+- **Files / features changed:** None.
+- **Decisions / notes:** No specific decisions recorded.
+- **Blockers:** None.
+- **Next steps:** None recorded.
+
 ## Session Entry Template
 
 Copy this section for each new work session and fill it in with the work completed.
@@ -148,7 +198,7 @@ Copy this section for each new work session and fill it in with the work complet
 
 | Measure | Total |
 |---|---:|
-| Recorded project work | 6 hours 4 minutes (6.07 hours) |
+| Recorded project work | 14 hours 4 minutes (14.07 hours) |
 | Target | 30–40 hours |
 
 Update the recorded total after each work session. Exclude administrative setup such as creating this log unless it is part of substantive project work.
