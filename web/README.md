@@ -2,6 +2,8 @@
 
 The deployed frontend lives in the `vite-calvinmerrell.com` folder of the `Nivlac17/calvinmerrell.com` website repository because the site is hosted as a static GitHub Pages app. It is available at `/PersonaBuilder/`. This `web/` folder contains the earlier Next.js implementation and the Supabase schema and Edge Functions used by the static app.
 
+In the Next.js implementation in this folder, persona sources can be added by pasting a titled story or by uploading `.txt`, `.md`, or Word `.docx` files. Google Docs can be pasted directly or downloaded from Google Docs as a Word document before uploading. Direct Google Drive import is not included. The deployed static Vite app has its own uploader and must be updated separately for these options to appear on the live site.
+
 ## Supabase setup
 
 1. Create a Supabase project.
@@ -31,4 +33,4 @@ For local use of the deployed Vite app, the website repository’s ignored `.env
 - `supabase/functions/ask-persona` retrieves the closest passages, asks the configured chat model for a source-grounded answer, and returns citation data.
 - Defaults are `text-embedding-3-small` and `gpt-4.1-mini`. Optional Edge Function secrets `OPENAI_EMBEDDING_MODEL` and `OPENAI_CHAT_MODEL` can override the defaults.
 
-The UI supports `.txt` files up to 10 MB; the indexing function limits extracted text to 500,000 characters per file. PDFs, OCR, audio, voice cloning, and model fine-tuning are outside the first release.
+The deployed Edge Function currently processes `.txt` files up to 10 MB; the indexing function limits extracted text to 500,000 characters per file. PDFs, legacy `.doc`, OCR, audio, voice cloning, direct Google Drive import, and model fine-tuning are outside the first release.
