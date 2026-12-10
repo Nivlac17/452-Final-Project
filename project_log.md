@@ -238,6 +238,16 @@ Use this log to record each project work session. Add a new entry whenever you w
 - **Blockers:** Could not inspect the signed-in account or reproduce the conversation issue while the live app was signed out.
 - **Next steps:** Check the conversation reload errors after signing in; consider surfacing failures from the chat refresh queries.
 
+### Session 24 — 2026-11-19 (late entry) — Competitor research for family-history products
+
+- **Time spent:** 2 hours (user-reported)
+- **Goals:** Become familiar with existing products, especially premium products focused on family history.
+- **Work completed:** Researched competing family-history products to understand the current market and the experience offered by higher-end services.
+- **Files / features changed:** `project_log.md` only.
+- **Decisions / notes:** No specific product names or feature decisions were recorded in this late entry.
+- **Blockers:** None.
+- **Next steps:** Use the research findings when reviewing PersonaBuilder's product direction and differentiation.
+
 ## Session Entry Template
 
 Copy this section for each new work session and fill it in with the work completed.
@@ -258,7 +268,7 @@ Copy this section for each new work session and fill it in with the work complet
 
 | Measure | Total |
 |---|---:|
-| Recorded project work | 17 hours 47 minutes (17.78 hours) |
+| Recorded project work | 19 hours 47 minutes (19.78 hours) |
 | Target | 30–40 hours |
 
 Update the recorded total after each work session. Exclude administrative setup such as creating this log unless it is part of substantive project work.
