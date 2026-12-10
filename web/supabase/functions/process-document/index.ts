@@ -1,5 +1,6 @@
 import { createClient } from "npm:@supabase/supabase-js@2";
 import OpenAI from "npm:openai@4";
+import { updatePersonaVoiceProfile } from "../_shared/voice-profile.ts";
 
 const corsHeaders = {
   "Access-Control-Allow-Origin": "*",
@@ -76,6 +77,39 @@ Deno.serve(async (request) => {
 
     const { error: readyError } = await supabase.from("documents").update({ status: "ready", chunk_count: total, error_message: null }).eq("id", document.id);
     if (readyError) throw new Error(readyError.message);
+
+    const serviceRoleKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
+    if (serviceRoleKey) {
+      try {
+        const { data: persona } = await supabase.from("personas")
+          .select("id,name,description,relationship")
+          .eq("id", document.persona_id)
+          .eq("user_id", authData.user.id)
+          .single();
+        if (persona) {
+          const { count: otherReadyDocuments } = await supabase.from("documents")
+            .select("id", { count: "exact", head: true })
+            .eq("persona_id", persona.id)
+            .eq("user_id", authData.user.id)
+            .eq("status", "ready")
+            .neq("id", document.id);
+          await updatePersonaVoiceProfile({
+            sources: [{ documentId: document.id, sourceText: text }],
+            userId: authData.user.id,
+            personaId: persona.id,
+            personaName: persona.name,
+            personaDescription: persona.description,
+            relationship: persona.relationship,
+            sourceScanComplete: otherReadyDocuments === 0,
+            supabaseUrl,
+            serviceRoleKey,
+            openAiKey,
+          });
+        }
+      } catch (voiceProfileError) {
+        console.warn("Automatic writing-style profile update failed.", voiceProfileError instanceof Error ? voiceProfileError.message : "Unknown error");
+      }
+    }
     return Response.json({ documentId, chunkCount: total }, { headers: corsHeaders });
   } catch (error) {
     const message = error instanceof Error ? error.message.slice(0, 400) : "Text indexing failed.";

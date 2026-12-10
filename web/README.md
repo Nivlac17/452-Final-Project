@@ -7,7 +7,7 @@ In the Next.js implementation in this folder, persona sources can be added by pa
 ## Supabase setup
 
 1. Create a Supabase project.
-2. Apply `supabase/migrations/0001_initial_schema.sql` in the Supabase SQL Editor. This enables pgvector, creates the persona/document/conversation tables, owner-only row-level security policies, and private Storage buckets.
+2. Apply the SQL files in `supabase/migrations/` in numerical order. The first migration creates the core persona/document tables and private Storage buckets; the second adds owner-readable, server-written quote evidence and automatic writing-style profiles.
 3. In **Authentication → Providers**, enable Email. Supabase Auth manages email/password accounts and stores password hashes; PersonaBuilder does not write passwords into application tables. Google sign-in can be configured later if needed.
 4. In **Authentication → URL Configuration**, set the site URL to `https://calvinmerrell.com/PersonaBuilder/` and add these allowed redirect URLs:
    - `https://calvinmerrell.com/PersonaBuilder/`
@@ -32,5 +32,6 @@ For local use of the deployed Vite app, the website repository’s ignored `.env
 - `supabase/functions/process-document` reads an authenticated user’s private text file, splits it into overlapping chunks, requests 1536-dimensional embeddings from `text-embedding-3-small`, and saves those chunks under the user’s account.
 - `supabase/functions/ask-persona` retrieves the closest passages, asks the configured chat model for a source-grounded answer, and returns citation data.
 - Defaults are `text-embedding-3-small` and `gpt-4.1-mini`. Optional Edge Function secrets `OPENAI_EMBEDDING_MODEL` and `OPENAI_CHAT_MODEL` can override the defaults.
+- After indexing a source, `process-document` automatically looks for explicitly quoted text, asks the configured chat model to retain only quotes confidently attributed to the persona, and builds a small writing-style profile when enough quote evidence exists (at least five quotes and 150 words). The first persona question also performs a one-time backfill from existing ready sources. The server-only `persona_voice_quotes` and `persona_voice_profiles` tables keep quote provenance and the generated profile; owner-only RLS permits reading, while Edge Functions write through the service role. `OPENAI_STYLE_MODEL` can override the chat model for profile generation. The `ask-persona` function uses the profile only to guide phrasing; retrieved passages remain the evidence for facts. If quotes are sparse or attribution is ambiguous, the app uses its normal response style.
 
 The deployed Edge Function currently processes `.txt` files up to 10 MB; the indexing function limits extracted text to 500,000 characters per file. PDFs, legacy `.doc`, OCR, audio, voice cloning, direct Google Drive import, and model fine-tuning are outside the first release.
