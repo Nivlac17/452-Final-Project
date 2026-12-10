@@ -1,0 +1,6 @@
+
+# Standalone DustSpeakers Pages build
+/dustspeakers-site/node_modules/
+/dustspeakers-site/dist/
+/dustspeakers-site/.env*
+!/dustspeakers-site/.env.example

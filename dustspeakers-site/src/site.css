@@ -1,0 +1,14 @@
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #101110;
+}
+
+.pb-app {
+  min-height: 100vh;
+}
