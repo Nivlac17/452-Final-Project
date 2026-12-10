@@ -218,6 +218,16 @@ Use this log to record each project work session. Add a new entry whenever you w
 - **Blockers:** None.
 - **Next steps:** Try a persona with enough directly attributed quotes and check that style changes while factual answers still cite retrieved sources.
 
+### Session 22 — 2026-12-09 — PersonaBuilder deployment, safeguards, and UI refinements
+
+- **Time spent:** About 54 minutes (estimated from active project task timestamps; idle gaps excluded)
+- **Goals:** Address production configuration, safety, and usability issues; refine the live PersonaBuilder interface.
+- **Work completed:** Updated Supabase Auth redirect settings for the production PersonaBuilder URL. Fixed portrait replacement ordering and the Ask button's loading cursor. Reviewed project behavior and discussed API-credit safeguards. Made the Source Library and Add their words sections independently collapsible by default, added collapsed Sources dropdowns to chat citations, and made conversations open at the newest message. Built and deployed the website updates.
+- **Files / features changed:** Live website repository `vite-calvinmerrell.com/src/PersonaBuilderApp.tsx` and `src/PersonaBuilder.css`; production Supabase Auth URL configuration; `project_log.md`.
+- **Decisions / notes:** Credit safeguards were recommended but not implemented. The confirmation-email test was not sent; it would require creating a temporary test account. The UI changes were deployed to `calvinmerrell.com/PersonaBuilder`.
+- **Blockers:** Confirmation-email test remains pending; no temporary account was created.
+- **Next steps:** Implement server-side usage limits and spend tracking; test the confirmation email and signed-in UI flows when appropriate.
+
 ## Session Entry Template
 
 Copy this section for each new work session and fill it in with the work completed.
@@ -238,7 +248,7 @@ Copy this section for each new work session and fill it in with the work complet
 
 | Measure | Total |
 |---|---:|
-| Recorded project work | 16 hours 3 minutes (16.05 hours) |
+| Recorded project work | 16 hours 57 minutes (16.95 hours) |
 | Target | 30–40 hours |
 
 Update the recorded total after each work session. Exclude administrative setup such as creating this log unless it is part of substantive project work.
