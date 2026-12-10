@@ -2,6 +2,8 @@
 
 This folder builds the independent DustSpeakers app hosted from the `Nivlac17/452-Final-Project` repository on GitHub Pages. It deploys to `https://dustspeakers.com/` and does not change the separate CalvinMerrell.com website.
 
+Use the same Supabase project as the CalvinMerrell.com DustSpeakers app. That keeps accounts, personas, source documents, and conversations shared between both domains.
+
 ## GitHub Pages configuration
 
 The repository's Pages source should be set to **GitHub Actions**. The deploy workflow reads two public configuration values from **Settings → Secrets and variables → Actions → Variables**:
