@@ -210,13 +210,13 @@ Use this log to record each project work session. Add a new entry whenever you w
 
 ### Session 21 — 2026-12-09 — Implement quote-derived writing-style profiles
 
-- **Time spent:** 27 minutes (elapsed implementation session, measured from the request using chat timestamps)
+- **Time spent:** About 28 minutes (elapsed active implementation and deployment time, measured using chat timestamps)
 - **Goals:** Make persona responses reflect writing patterns in direct source quotations without relying on user-written style notes or demographic assumptions.
-- **Work completed:** Added automatic extraction and attribution of direct quotes, an evidence-thresholded style profile, owner-readable quote/profile storage, first-chat backfill for existing sources, and style-only prompt guidance. Applied the additive profile migration to the production Supabase project.
+- **Work completed:** Added automatic extraction and attribution of direct quotes, an evidence-thresholded style profile, owner-readable quote/profile storage, first-chat backfill for existing sources, and style-only prompt guidance. Applied the additive profile migration and deployed both updated Edge Functions to production; verified both report active.
 - **Files / features changed:** `web/supabase/functions/_shared/voice-profile.ts`, `web/supabase/functions/process-document/index.ts`, `web/supabase/functions/ask-persona/index.ts`, `web/supabase/migrations/0002_persona_voice_profiles.sql`, `web/README.md`; production Supabase schema.
-- **Decisions / notes:** A profile requires at least five attributed quotes and 150 words. Retrieved passages remain the evidence for factual answers. Function deployment is awaiting explicit confirmation from the user because the Supabase CLI requires it.
-- **Blockers:** The Supabase CLI blocked deployment of `process-document` pending user confirmation; the deployed functions still use the previous behavior.
-- **Next steps:** Confirm deployment of both updated Edge Functions, then test a persona with enough directly attributed quotes.
+- **Decisions / notes:** A profile requires at least five attributed quotes and 150 words. Retrieved passages remain the evidence for factual answers. Both production functions are active.
+- **Blockers:** None.
+- **Next steps:** Try a persona with enough directly attributed quotes and check that style changes while factual answers still cite retrieved sources.
 
 ## Session Entry Template
 
@@ -238,7 +238,7 @@ Copy this section for each new work session and fill it in with the work complet
 
 | Measure | Total |
 |---|---:|
-| Recorded project work | 16 hours 2 minutes (16.03 hours) |
+| Recorded project work | 16 hours 3 minutes (16.05 hours) |
 | Target | 30–40 hours |
 
 Update the recorded total after each work session. Exclude administrative setup such as creating this log unless it is part of substantive project work.
