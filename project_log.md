@@ -228,6 +228,16 @@ Use this log to record each project work session. Add a new entry whenever you w
 - **Blockers:** Confirmation-email test remains pending; no temporary account was created.
 - **Next steps:** Implement server-side usage limits and spend tracking; test the confirmation email and signed-in UI flows when appropriate.
 
+### Session 23 — 2026-12-09 to 2026-12-10 — Review and deploy authentication improvements
+
+- **Time spent:** About 50 minutes (estimated active work across this session)
+- **Goals:** Investigate conversation persistence, add email password recovery, and simplify the sign-in and account-creation experience.
+- **Work completed:** Reviewed the conversation save and reload flow plus available Supabase logs. Found that chat refresh ignores read errors, which could make saved conversations appear missing; could not reproduce against the account because the live app was signed out. Added email-based password reset and a new-password recovery screen, then separated sign-in and account creation into distinct views. Pushed the changes and confirmed the GitHub Pages deployment succeeded; verified both auth views on the live site.
+- **Files / features changed:** Website repository `vite-calvinmerrell.com/src/PersonaBuilderApp.tsx` and `src/PersonaBuilder.css`; GitHub Pages deployment; `project_log.md`.
+- **Decisions / notes:** Password reset uses the existing production PersonaBuilder redirect and a neutral response message. Sign-in remains the default view; account creation is available through a link. The conversation reload issue remains unconfirmed and unfixed.
+- **Blockers:** Could not inspect the signed-in account or reproduce the conversation issue while the live app was signed out.
+- **Next steps:** Check the conversation reload errors after signing in; consider surfacing failures from the chat refresh queries.
+
 ## Session Entry Template
 
 Copy this section for each new work session and fill it in with the work completed.
@@ -248,7 +258,7 @@ Copy this section for each new work session and fill it in with the work complet
 
 | Measure | Total |
 |---|---:|
-| Recorded project work | 16 hours 57 minutes (16.95 hours) |
+| Recorded project work | 17 hours 47 minutes (17.78 hours) |
 | Target | 30–40 hours |
 
 Update the recorded total after each work session. Exclude administrative setup such as creating this log unless it is part of substantive project work.
