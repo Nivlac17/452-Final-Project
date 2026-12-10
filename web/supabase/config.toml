@@ -3,3 +3,6 @@ verify_jwt = true
 
 [functions.ask-persona]
 verify_jwt = true
+
+[functions.ask-harold-demo]
+verify_jwt = false
