@@ -316,7 +316,17 @@ Use this log to record each project work session. Add a new entry whenever you w
 - **Files / features changed:** README.md, docs/final_report.md, initial_design.md, project_log.md, web documentation and app configuration, and the Harold demo CORS allowlist.
 - **Decisions / notes:** The class-channel post has not yet been published; add its URL to the report after posting. The standalone Vite site and Next.js prototype builds succeeded. Recent GitHub Pages builds for both domain repositories succeeded. The code change allowing the Harold demo from dustspeakers.com was pushed, but the Supabase CLI requires explicit confirmation before deploying that Edge Function to production. GitHub Pages reports DNS validation in progress for dustspeakers.com; its A and CNAME records match the expected configuration, but the HTTPS certificate has not yet been issued.
 - **Blockers:** Supabase production deployment is awaiting confirmation. HTTPS for dustspeakers.com remains pending certificate issuance.
-- **Next steps:** Complete the planned one-hour user-testing session tonight and record actual findings and time after it is done. Publish the class-channel post and add its URL. Recheck the domain certificate and finish the Supabase Edge Function deployment when approved.
+- **Next steps:** Publish the class-channel post and add its URL. Recheck the domain certificate and finish the Supabase Edge Function deployment when approved.
+
+### Session 32 — 2026-12-11 — User testing and holiday-memory ideas
+
+- **Time spent:** 2 hours (user-reported)
+- **Goals:** Test DustSpeakers with its primary user and gather ideas for making family memories feel more personal and timely.
+- **Work completed:** Conducted a positive user-testing session and discussed how the product could better capture recurring family traditions, especially holiday traditions.
+- **Files / features changed:** User testing and product planning; no code changes recorded.
+- **Decisions / notes:** Explore ways to let families record traditions such as Christmas and Easter memories. Consider a seasonal experience that makes it natural to revisit Christmas memories around Christmas and Easter memories around Easter, while keeping the underlying memories available year-round.
+- **Blockers:** None reported.
+- **Next steps:** Sketch and evaluate a respectful, user-controlled seasonal memories feature; avoid making the AI imply that an ancestor is actually present or speaking.
 
 ## Session Entry Template
 
@@ -338,9 +348,7 @@ Copy this section for each new work session and fill it in with the work complet
 
 | Measure | Total |
 |---|---:|
-| Recorded project work | 28 hours 42 minutes (28.70 hours) |
+| Recorded project work | 30 hours 42 minutes (30.70 hours) |
 | Target | 30–40 hours |
 
 Update the recorded total after each work session. Exclude administrative setup such as creating this log unless it is part of substantive project work.
-
-**Planned work:** One hour of user testing is scheduled for tonight. It is not included in the recorded total until completed.
