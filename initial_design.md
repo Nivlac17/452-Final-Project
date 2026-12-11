@@ -1,12 +1,12 @@
-# PersonaBuilder — Initial Design
+# DustSpeakers — Initial Design
 
 **Course:** CS 452 Final Project  
 **Project status:** Initial design; implementation decisions may be refined as we build.  
-**Target:** A functioning, sign-in-only website at `calvinmerrell.com/PersonaBuilder` by the end of class.
+**Target:** A functioning, sign-in-only website at `calvinmerrell.com/DustSpeakers` by the end of class.
 
 ## Purpose and Goals
 
-PersonaBuilder lets a signed-in user create AI personas grounded in text they provide about a person. A user can create a persona with a name, picture, short description, and relationship; upload text files; and ask questions whose answers are based on relevant passages from those files.
+DustSpeakers lets a signed-in user create AI personas grounded in text they provide about a person. A user can create a persona with a name, picture, short description, and relationship; upload text files; and ask questions whose answers are based on relevant passages from those files.
 
 The app will present answers as **evidence-based best guesses**, not as the real person speaking. Answers should cite the uploaded source material and acknowledge when the material does not support a confident response.
 
@@ -105,7 +105,7 @@ erDiagram
 
 ```mermaid
 flowchart LR
-    U[User's browser] -->|HTTPS| W[Next.js website<br/>calvinmerrell.com/PersonaBuilder]
+    U[User's browser] -->|HTTPS| W[Next.js website<br/>calvinmerrell.com/DustSpeakers]
     W -->|Google sign-in / session| A[Supabase Auth]
     W -->|Authenticated requests| S[Next.js server routes]
     S -->|Read/write with user identity| DB[(Supabase Postgres<br/>personas, documents, chunks,<br/>conversations, messages)]
@@ -163,6 +163,6 @@ The BYU Fall 2026 calendar lists **December 10, 2026** as the last day of class 
 | Sun, Dec 6 | Display source citations and an insufficient-evidence response. |
 | Mon, Dec 7 | Add persona editing and upload-more-content workflow. |
 | Tue, Dec 8 | Check complete user flow, account boundaries, and loading/error states. |
-| Wed, Dec 9 | Deploy to `/PersonaBuilder`, resolve deployment issues, and prepare demo data. |
+| Wed, Dec 9 | Deploy to `/DustSpeakers`, resolve deployment issues, and prepare demo data. |
 | Thu, Dec 10 | Final review/demo, update project log and report notes, and capture remaining limitations. |
 

@@ -1,7 +1,12 @@
 import { createClient } from "npm:@supabase/supabase-js@2";
 import OpenAI from "npm:openai@4";
 
-const allowedOrigins = new Set(["https://calvinmerrell.com", "http://localhost:5173"]);
+const allowedOrigins = new Set([
+  "https://calvinmerrell.com",
+  "https://dustspeakers.com",
+  "https://www.dustspeakers.com",
+  "http://localhost:5173",
+]);
 const haroldDescription = "This is a great man who lived his whole life in North East Utah. He is one of the greatest men to walk this earth though he lived a simple life. Ask him a question!";
 
 function responseHeaders(origin: string | null) {
@@ -23,7 +28,7 @@ Deno.serve(async (request) => {
   const origin = request.headers.get("Origin");
   const headers = responseHeaders(origin);
   if (request.method === "OPTIONS") return new Response("ok", { headers });
-  if (origin && !allowedOrigins.has(origin)) return Response.json({ error: "This demo is available on calvinmerrell.com." }, { status: 403, headers });
+  if (origin && !allowedOrigins.has(origin)) return Response.json({ error: "This demo is not available from this site." }, { status: 403, headers });
   if (request.method !== "POST") return Response.json({ error: "Use POST." }, { status: 405, headers });
   const length = Number(request.headers.get("Content-Length") ?? 0);
   if (length > 4096) return Response.json({ error: "Keep your question under 500 characters." }, { status: 413, headers });

@@ -32,7 +32,7 @@ export default async function PersonaPage({ params }: { params: Promise<{ id: st
 
   const readyDocuments = (documents ?? []).filter((document) => document.status === "ready");
   return <main className="shell">
-    <header className="topbar"><Link href="/" className="brand"><span className="brand-mark">p</span>personabuilder</Link><Link href="/" className="pill-button">All personas</Link></header>
+    <header className="topbar"><Link href="/" className="brand"><span className="brand-mark">d</span>DustSpeakers</Link><Link href="/" className="pill-button">All personas</Link></header>
     <Link href="/" className="back-link"><ArrowLeft size={14} />Your personas</Link>
     <section className="detail-head">
       <div className="detail-portrait">{imageUrl ? <Image src={imageUrl} alt={persona.name} width={500} height={625} unoptimized /> : <div className="portrait-initial"><UserRound size={50} strokeWidth={1.1} /></div>}</div>

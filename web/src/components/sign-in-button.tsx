@@ -12,7 +12,7 @@ export function SignInButton({ disabled = false }: { disabled?: boolean }) {
     setBusy(true);
     try {
       const supabase = createClient();
-      const redirectTo = `${window.location.origin}${process.env.NEXT_PUBLIC_BASE_PATH ?? "/PersonaBuilder"}/auth/callback`;
+      const redirectTo = `${window.location.origin}${process.env.NEXT_PUBLIC_BASE_PATH ?? "/DustSpeakers"}/auth/callback`;
       const { error: authError } = await supabase.auth.signInWithOAuth({
         provider: "google",
         options: { redirectTo },

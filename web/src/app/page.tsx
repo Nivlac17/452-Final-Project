@@ -9,7 +9,7 @@ export default async function Home() {
   const supabase = await createClient();
   if (!supabase) {
     return <main className="center-screen"><section className="login-card">
-      <div className="brand"><span className="brand-mark">p</span>personabuilder</div>
+      <div className="brand"><span className="brand-mark">d</span>DustSpeakers</div>
       <div className="eyebrow" style={{ marginTop: 34 }}>A life, in their words</div>
       <h1>Keep their stories close.</h1>
       <p>Build a thoughtful AI persona from the writing and memories you provide. Ask questions, explore what they shared, and see the words behind every answer.</p>
@@ -20,7 +20,7 @@ export default async function Home() {
 
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) return <main className="center-screen"><section className="login-card">
-    <div className="brand"><span className="brand-mark">p</span>personabuilder</div>
+    <div className="brand"><span className="brand-mark">d</span>DustSpeakers</div>
     <div className="eyebrow" style={{ marginTop: 34 }}>A life, in their words</div>
     <h1>Keep their stories close.</h1>
     <p>Build a thoughtful AI persona from the writing and memories you provide. Ask questions, explore what they shared, and see the words behind every answer.</p>
@@ -39,7 +39,7 @@ export default async function Home() {
   }));
 
   return <main className="shell">
-    <header className="topbar"><Link href="/" className="brand"><span className="brand-mark">p</span>personabuilder</Link>
+    <header className="topbar"><Link href="/" className="brand"><span className="brand-mark">d</span>DustSpeakers</Link>
       <div className="top-actions"><span>{user.email}</span><SignOutButton /></div>
     </header>
     <section className="hero"><div className="eyebrow"><Sparkles size={13} style={{ display: "inline", verticalAlign: "-2px", marginRight: 7 }} />Your people, remembered</div>

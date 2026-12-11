@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "PersonaBuilder — a life in their words",
+  title: "DustSpeakers — a life in their words",
   description: "Build evidence-grounded AI personas from the writing and memories you provide.",
 };
 

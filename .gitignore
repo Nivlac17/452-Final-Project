@@ -4,3 +4,9 @@
 /dustspeakers-site/dist/
 /dustspeakers-site/.env*
 !/dustspeakers-site/.env.example
+
+# Local system, Supabase CLI, and family-source files
+.DS_Store
+/web/supabase/.temp/
+/haroldAngus*.txt
+/web/haroldAngus*.txt
