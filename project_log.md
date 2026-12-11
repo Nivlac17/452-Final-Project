@@ -310,7 +310,7 @@ Use this log to record each project work session. Add a new entry whenever you w
 
 ### Session 31 — 2026-12-10 — Final report and submission preparation
 
-- **Time spent:** Not separately tracked; not added to the recorded effort total.
+- **Time spent:** 2 hours (user-reported)
 - **Goals:** Prepare the CS 452 final report, organize project links and submission details, and document both DustSpeakers domains for final review.
 - **Work completed:** Wrote and pushed the final report with the project summary, diagrams, four key learnings, AI integration and development process, personal motivation, and engineering notes. Added a project README and synchronized the documented domain setup. Prepared a class-channel post draft for the user to post. The report names the public Harold demo, links the GitHub repository, and records the choice “yes, share.”
 - **Files / features changed:** README.md, docs/final_report.md, initial_design.md, project_log.md, web documentation and app configuration, and the Harold demo CORS allowlist.
@@ -338,7 +338,7 @@ Copy this section for each new work session and fill it in with the work complet
 
 | Measure | Total |
 |---|---:|
-| Recorded project work | 26 hours 42 minutes (26.70 hours) |
+| Recorded project work | 28 hours 42 minutes (28.70 hours) |
 | Target | 30–40 hours |
 
 Update the recorded total after each work session. Exclude administrative setup such as creating this log unless it is part of substantive project work.
