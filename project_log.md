@@ -308,6 +308,16 @@ Use this log to record each project work session. Add a new entry whenever you w
 - **Blockers:** None reported.
 - **Next steps:** Continue project work using the restored deployment and file access.
 
+### Session 31 — 2026-12-10 — Final report and submission preparation
+
+- **Time spent:** Not separately tracked; not added to the recorded effort total.
+- **Goals:** Prepare the CS 452 final report, organize project links and submission details, and document both DustSpeakers domains for final review.
+- **Work completed:** Wrote and pushed the final report with the project summary, diagrams, four key learnings, AI integration and development process, personal motivation, and engineering notes. Added a project README and synchronized the documented domain setup. Prepared a class-channel post draft for the user to post. The report names the public Harold demo, links the GitHub repository, and records the choice “yes, share.”
+- **Files / features changed:** README.md, docs/final_report.md, initial_design.md, project_log.md, web documentation and app configuration, and the Harold demo CORS allowlist.
+- **Decisions / notes:** The class-channel post has not yet been published; add its URL to the report after posting. The standalone Vite site and Next.js prototype builds succeeded. Recent GitHub Pages builds for both domain repositories succeeded. The code change allowing the Harold demo from dustspeakers.com was pushed, but the Supabase CLI requires explicit confirmation before deploying that Edge Function to production. GitHub Pages reports DNS validation in progress for dustspeakers.com; its A and CNAME records match the expected configuration, but the HTTPS certificate has not yet been issued.
+- **Blockers:** Supabase production deployment is awaiting confirmation. HTTPS for dustspeakers.com remains pending certificate issuance.
+- **Next steps:** Complete the planned one-hour user-testing session tonight and record actual findings and time after it is done. Publish the class-channel post and add its URL. Recheck the domain certificate and finish the Supabase Edge Function deployment when approved.
+
 ## Session Entry Template
 
 Copy this section for each new work session and fill it in with the work completed.
@@ -332,3 +342,5 @@ Copy this section for each new work session and fill it in with the work complet
 | Target | 30–40 hours |
 
 Update the recorded total after each work session. Exclude administrative setup such as creating this log unless it is part of substantive project work.
+
+**Planned work:** One hour of user testing is scheduled for tonight. It is not included in the recorded total until completed.
